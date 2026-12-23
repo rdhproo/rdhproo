@@ -27,6 +27,15 @@ Software Engineer at **UPA. TIK Universitas Tanjungpura**, focused on building r
 
 ---
 
+### Certifications
+
+| Certification | Issuing Organization | Validity |
+| :--- | :--- | :---: |
+| **Certified System Analyst (CSA)** | Badan Nasional Sertifikasi Profesi (BNSP) | Jan 2025 – Jan 2028 |
+| **Certified Programmer (CPro)** — *Python* | Badan Nasional Sertifikasi Profesi (BNSP) | Jan 2025 – Jan 2028 |
+
+---
+
 ### Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in/rdhpro-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/rdhpro)
 [![Instagram](https://img.shields.io/badge/Instagram-rdhpro-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/rdhpro)
