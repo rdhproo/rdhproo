@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hi, I'm Ridho Prabowo 👋
 
-<!--
-**rdhproo/rdhproo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer at **UPA. TIK Universitas Tanjungpura**, focused on building reliable, secure, production-grade monolithic web applications with **Python, Django, HTMX, and PostgreSQL**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Production Systems
+
+- **[SiRIMBA — FAHUTAN Universitas Tanjungpura](https://github.com/rdhproo/SiRIMBA-showcase)** · [`Live Portal ↗`](https://sirimba.untan.ac.id)  
+  End-to-end digital administrative correspondence & archival platform serving students, faculty, and staff across 28 services in 4 divisions. Built with Django (ASGI), Django Channels (WebSocket), PostgreSQL, Redis, HTMX, Tailwind CSS, Campus SSO (OIDC), and institutional cloud APIs — backed by 848+ automated tests. *(Private institutional repository — public architecture & case study available via link above.)*
+
+- **Arsipin — UPA TIK Universitas Tanjungpura** *(Private Institutional System)*  
+  Digital non-academic correspondence archival and retrieval system built for administrative staff with audit logging and fast search workflows.
+
+---
+
+### Core Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![HTMX](https://img.shields.io/badge/HTMX-3D72D7?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+### Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in/rdhpro-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/rdhpro)
+[![X](https://img.shields.io/badge/X-@rdhproo-000000?style=flat-square&logo=x)](https://x.com/rdhproo)
