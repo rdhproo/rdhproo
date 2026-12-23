@@ -7,7 +7,7 @@ Software Engineer at **UPA. TIK Universitas Tanjungpura**, focused on building r
 ### Featured Production Systems
 
 - **[SiRIMBA — FAHUTAN Universitas Tanjungpura](https://github.com/rdhproo/SiRIMBA-showcase)** · [`Live Portal ↗`](https://sirimba.untan.ac.id)  
-  End-to-end digital administrative correspondence & archival platform serving students, faculty, and staff across 28 services in 4 divisions. Built with Django (ASGI), Django Channels (WebSocket), PostgreSQL, Redis, HTMX, Tailwind CSS, Campus SSO (OIDC), and institutional cloud APIs — backed by 848+ automated tests. *(Private institutional repository — public architecture & case study available via link above.)*
+  End-to-end digital administrative correspondence & archival platform serving students, faculty, and staff across 28 services in 4 divisions. Built with Django (ASGI), Django Channels (WebSocket), PostgreSQL, Redis, HTMX, Tailwind CSS, Campus SSO (OIDC), and institutional cloud APIs. *(Private institutional repository — public architecture & case study available via link above.)*
 
 - **Arsipin — UPA TIK Universitas Tanjungpura** *(Private Institutional System)*  
   Digital non-academic correspondence archival and retrieval system built for administrative staff with audit logging and fast search workflows.
