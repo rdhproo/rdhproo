@@ -1,4 +1,4 @@
-### Hi, I'm Ridho Prabowo 👋
+### Hi, I'm Ridho Prabowo, S.Kom. 👋
 
 Software Engineer at **UPA. TIK Universitas Tanjungpura**, focused on building reliable, secure, production-grade monolithic web applications with **Python, Django, HTMX, and PostgreSQL**.
 
@@ -29,4 +29,7 @@ Software Engineer at **UPA. TIK Universitas Tanjungpura**, focused on building r
 
 ### Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in/rdhpro-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/rdhpro)
+[![Instagram](https://img.shields.io/badge/Instagram-rdhpro-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/rdhpro)
+[![Threads](https://img.shields.io/badge/Threads-@rdhpro-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.net/@rdhpro)
 [![X](https://img.shields.io/badge/X-@rdhproo-000000?style=flat-square&logo=x)](https://x.com/rdhproo)
+
